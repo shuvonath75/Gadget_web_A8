@@ -1,0 +1,119 @@
+[
+  {
+    "product_id": "P-001",
+    "product_title": "iPhone 17 Pro Max",
+    "product_image": "https://tse4.mm.bing.net/th/id/OIP.00rpkiYVxlZjlc4ikclutwHaHa?pid=Api&P=0&h=220",
+    "category": "Smartphones",
+    "price": 1599,
+    "description": "Apple iPhone 17 Pro Max with A20 Bionic chip, Ultra Retina XDR display, and advanced quad-camera system.",
+    "specification": [
+      "Chipset: Apple A20 Bionic",
+      "Display: 6.9'' Ultra Retina XDR",
+      "Storage: 256GB / 512GB / 1TB",
+      "Camera: 48MP + 12MP + Telephoto + LiDAR",
+      "Battery: 5000mAh",
+      "Charging: 35W Fast Charging",
+      "OS: iOS 19"
+    ],
+    "availability": true,
+    "rating": 4.9,
+    "brand": "Apple"
+  },
+  {
+    "product_id": "P-002",
+    "product_title": "Samsung Galaxy S25 Ultra",
+    "product_image": "https://tse1.mm.bing.net/th/id/OIP.AKdX5mWDMSGt9tWtqrNnrgHaHa?pid=Api&P=0&h=220",
+    "category": "Smartphones",
+    "price": 1399,
+    "description": "Samsung S25 Ultra with Snapdragon 8 Gen 5, 200MP quad camera, and premium Dynamic AMOLED 2X display.",
+    "specification": [
+      "Chipset: Snapdragon 8 Gen 5",
+      "Display: 6.8'' Dynamic AMOLED 2X",
+      "Storage: 256GB / 512GB",
+      "Camera: 200MP + 50MP + 12MP + 10MP",
+      "Battery: 5100mAh",
+      "Charging: 45W Fast Charging",
+      "OS: Android 15"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "Samsung"
+  },
+  {
+    "product_id": "P-003",
+    "product_title": "Samsung Galaxy Z Flip 7",
+    "product_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc8WvIKOoI2QaH60axGZAMthjRA0jMeovocQ&s",
+    "category": "Smartphones",
+    "price": 1299,
+    "description": "Samsung Galaxy Z Flip 7 with improved hinge durability and larger outer display for better multitasking.",
+    "specification": [
+      "Chipset: Snapdragon 8 Gen 5",
+      "Display: 6.9'' Foldable AMOLED + 3.8'' Cover Display",
+      "Storage: 256GB / 512GB",
+      "Camera: 50MP + 12MP Dual",
+      "Battery: 4000mAh",
+      "Charging: 25W Fast Charging",
+      "OS: Android 15"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "Samsung"
+  },
+  {
+    "product_id": "P-004",
+    "product_title": "MacBook Pro 16 (2025) M5 Max",
+    "product_image": "https://tse2.mm.bing.net/th/id/OIP.vHcUKORsZ2AQq6mAoAxAvAHaE7?pid=Api&P=0&h=220",
+    "category": "Laptops",
+    "price": 3499,
+    "description": "MacBook Pro 16-inch (2025) with M5 Max chip offering unmatched performance for creators and developers.",
+    "specification": [
+      "Chipset: Apple M5 Max",
+      "RAM: 32GB / 64GB / 128GB",
+      "Storage: 1TB / 2TB / 4TB SSD",
+      "Display: 16.2'' Liquid Retina XDR",
+      "Battery: 100Wh",
+      "OS: macOS 15"
+    ],
+    "availability": false,
+    "rating": 4.9,
+    "brand": "Apple"
+  },
+  {
+    "product_id": "P-005",
+    "product_title": "Asus ROG Strix G20 (2025)",
+    "product_image": "https://tse1.mm.bing.net/th/id/OIP.IfFNTenqyawAKn-hpmdmGAHaFj?pid=Api&P=0&h=220",
+    "category": "Laptops",
+    "price": 2299,
+    "description": "Gaming-focused laptop with Intel 15th-Gen processor and NVIDIA RTX 5090 mobile GPU.",
+    "specification": [
+      "Processor: Intel Core i9 15th Gen",
+      "GPU: NVIDIA RTX 5090 (Laptop)",
+      "RAM: 32GB DDR5",
+      "Storage: 2TB SSD",
+      "Display: 17.3'' 240Hz QHD+",
+      "Cooling: Dual-Fan CryoTech System"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "Asus"
+  },
+  {
+    "product_id": "P-006",
+    "product_title": "Dell XPS 16 (2025)",
+    "product_image": "https://tse2.mm.bing.net/th/id/OIP.tEZxA0rEpdamS_jdJg5fWgHaFw?pid=Api&P=0&h=220",
+    "category": "Laptops",
+    "price": 1899,
+    "description": "Dell XPS 16 with Intel 15th Gen processor and OLED UHD display providing a premium productivity experience.",
+    "specification": [
+      "Processor: Intel Core i7 15th Gen",
+      "RAM: 16GB / 32GB DDR5",
+      "Storage: 512GB / 1TB SSD",
+      "Display: 16'' 4K OLED",
+      "Battery: 86Wh",
+      "OS: Windows 12"
+    ],
+    "availability": true,
+    "rating": 4.5,
+    "brand": "Dell"
+  }
+]
